@@ -11,14 +11,17 @@
 * Packages: stixpy
 * Inputs: ELUTS, Energy offsets, FITs files
 
-
-### Basic science (photon) - August 2021
-* Convert count-rate to incident photon rates
+### Science (photon) - August 2021 😅
+* Fit observed count-rate spectra to to solar models to obtain photon spectrum 
 * Build spectrometer response matrix, detector response matrix, detector model (based on IDL code)
+  * For initial versions could use high res IDL generated DRMs
+* Create model photon spectrum, pass through SRM to obtain count-rate for model and then fits to obtain parameters
+* Direct inversion ?
 * Packeges:
-   * rontogen? possible extend need to add versioned xcom data + detector model
+   * stixpy -  main interface 
+   * rontogen? - possibly extend need to add versioned xcom data + detector model
    * STIXcore - build per-detector SRM 
-   * stixpy - use per-doctor SRM to convert count to photons
+   * sunxpec - solar model and fitting?
 * Inputs: 
 
 ### Basic Imaging - December 2021
@@ -27,13 +30,4 @@
   * stixpy - main interface will use STIXcore and xrayvsion
   * STIXcore - non-visibility based imaging
   * xrayvision - visibility imaging
-* Inputs: 
-
-### Spectral Fitting - December 2021
-* Fit observer x-ray spectrum to solar models
-* Packages:
-  * stixpy
-  * sunxspex
-  * STIXcore
-  * roentgen
-* 
+* Inputs:
