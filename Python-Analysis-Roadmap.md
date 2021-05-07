@@ -6,6 +6,7 @@
 ### Basic science (count-rate) - July 2021
 * Search, download and plot count-rate data for all products (expected inputs are L1/L2 fits) 
 * Combine data from requests and transform data from one product to another e.g. compressed pixel data to visibly or spectrogram
+* Slice and combine time/energy bins
 * Apply energy offsets and per detector energy channels corrections
 * Packages: stixpy
 * Inputs: ELUTS, Energy offsets, FITs files
